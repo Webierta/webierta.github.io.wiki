@@ -1,7 +1,7 @@
 ![Genie Logo](http://genie.webierta.skn1.com/_media/genietext.png)
 # Genie Doc
 ## Wiki de programación con Genie.
-```genie
+```vala
 init
     print "¡Hola mundo, Genie te saluda."
 ```
